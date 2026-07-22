@@ -1,0 +1,24 @@
+{
+  "name": "sit725_task2.2p",
+  "version": "1.0.0",
+  "description": "SIT 725 Week 2 Task 2.2P",
+  "homepage": "https://github.com/Snoopdog120/SIT725_Task2.2P#readme",
+  "bugs": {
+    "url": "https://github.com/Snoopdog120/SIT725_Task2.2P/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Snoopdog120/SIT725_Task2.2P.git"
+  },
+  "license": "MIT",
+  "author": "JR",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js"
+  },
+  
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
